@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane id="AnchorPane" prefHeight="701.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controladores.FormularioControlador">
+   <children>
+      <Label layoutX="264.0" layoutY="6.0" text="Atraccion" />
+      <Label layoutX="85.0" layoutY="105.0" text="Capacidad maxima" />
+      <Label layoutX="131.0" layoutY="80.0" />
+      <Label layoutX="126.0" layoutY="32.0" text="Id" />
+      <Label layoutX="109.0" layoutY="72.0" text="Nombre" />
+      <Label layoutX="108.0" layoutY="223.0" text="IdFabricante" />
+      <Label layoutX="104.0" layoutY="182.0" text="Año instalacion" />
+      <Label fx:id="lblFabricante" layoutX="234.0" layoutY="280.0" text="Fabricantes" wrapText="true" />
+      <Label layoutX="95.0" layoutY="566.0" text="Profundad maxima" />
+      <Label layoutX="97.0" layoutY="532.0" text="Velocidad maxima" />
+      <Label layoutX="133.0" layoutY="491.0" text="Tipo" />
+      <TextField fx:id="txtId" layoutX="219.0" layoutY="28.0" prefHeight="1.0" prefWidth="149.0" />
+      <TextField fx:id="txtNombre" layoutX="219.0" layoutY="68.0" prefHeight="1.0" prefWidth="149.0" />
+      <TextField fx:id="txtCapacidadMaxima" layoutX="219.0" layoutY="101.0" prefHeight="1.0" prefWidth="149.0" />
+      <TextField fx:id="txtCostoMantenimientoMensual" layoutX="219.0" layoutY="134.0" prefHeight="1.0" prefWidth="149.0" />
+      <TextField fx:id="txtIdFabricante" layoutX="219.0" layoutY="219.0" prefHeight="1.0" prefWidth="149.0" />
+      <TextField fx:id="txtTipo" layoutX="215.0" layoutY="487.0" prefHeight="1.0" prefWidth="149.0" promptText="mecanica o acuatica" />
+      <TextField fx:id="txtVelocidadMaxima" layoutX="215.0" layoutY="528.0" prefHeight="1.0" prefWidth="149.0" promptText="Completar solo si es mecanica" />
+      <TextField fx:id="txtProfundidadMaxima" layoutX="215.0" layoutY="562.0" prefHeight="1.0" prefWidth="149.0" promptText="Completar solo si es acuatica" />
+      <Button fx:id="btnAceptar" layoutX="198.0" layoutY="643.0" mnemonicParsing="false" onAction="#aceptar" text="Aceptar" />
+      <Button fx:id="btnCancelar" layoutX="301.0" layoutY="643.0" mnemonicParsing="false" onAction="#cancelar" text="Cancelar" />
+      <TextField fx:id="txtAñoInstalacion" layoutX="219.0" layoutY="178.0" prefHeight="1.0" prefWidth="149.0" />
+      <Label layoutX="45.0" layoutY="138.0" text="Costo mantenimento mensual" />
+   </children>
+</AnchorPane>
